@@ -151,7 +151,7 @@ This is a simulated portfolio project designed for engineering exploration. It d
 
 ## My Professional Perspective
 
-I believe technology should do more than look impressive. It should solve something.
+I enjoy combining business strategy, technology and clear communication to build practical digital solutions and meaningful product experiences.
 
 My experience in content strategy and digital growth has taught me to understand business requirements, communicate ideas clearly and create meaningful digital experiences.
 
