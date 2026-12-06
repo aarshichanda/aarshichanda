@@ -1,26 +1,217 @@
 # Hi, I'm Aarshi Chanda 👋
 
-### Content, Technology & AI-Enabled Solutions
+### Founder of WhiskingMonkey | Digital Marketing & Growth | Full-Stack Development | AI & Automation
 
-**20 Years of Professional Experience | Technical Writing | Full-Stack Development | AI & Automation**
+I am the Founder of **WhiskingMonkey**, an independent digital and technology initiative focused on digital marketing, software products, AI-enabled solutions and business automation.
 
-I am a content and digital growth professional with 20 years of experience in content development, content strategy, SEO, digital communication and business-focused storytelling.
+My professional interests span digital marketing strategy, organic growth, full-stack development, backend engineering and emerging AI technologies.
 
-Over the years, my work has evolved at the intersection of content, technology and business. Alongside my professional experience in content marketing and digital growth, I have expanded my technical capabilities into full-stack web development, backend engineering, API documentation and AI-enabled workflows.
+I enjoy working at the intersection of business and technology — understanding business challenges, identifying opportunities, developing digital products and building practical solutions.
 
-I enjoy understanding how digital products work behind the scenes - from business requirements and application architecture to APIs, databases and user-facing experiences.
+My work combines three complementary areas:
 
-My approach combines three perspectives:
+- **Digital Marketing & Growth:** Digital strategy, SEO, organic visibility, marketing operations and business growth.
+- **Technology & Product Development:** Full-stack applications, backend engineering, APIs, databases and software architecture.
+- **AI & Automation:** Generative AI, AI-assisted development, intelligent workflows and business process automation.
 
-- **Business:** Understanding problems, requirements and opportunities.
-- **Technology:** Designing and building practical digital solutions.
-- **Communication:** Making complex technical concepts understandable and useful.
+I am particularly interested in building useful software products, exploring AI applications and connecting business requirements with technology.
 
-I am particularly interested in backend engineering, product development, AI automation and building technology that solves real business problems.
+---
+
+## Founder & Business
+
+### WhiskingMonkey
+**Founder | Digital Marketing, Technology & AI Solutions**
+
+WhiskingMonkey is my independent business initiative focused on helping businesses grow through digital strategy, technology and automation.
+
+Our areas of focus include:
+
+- Digital Marketing & Growth Strategy
+- SEO and Organic Visibility
+- Website and Application Development
+- AI & Business Process Automation
+- Software Product Development
+- Technical Writing and Documentation
+
+Through WhiskingMonkey, I conceptualise, develop and manage independent software products, explore SaaS business models and work on practical digital solutions.
+
+**Website:** https://whiskingmonkey.com/
+
+---
+
+## Featured Projects
+
+### 1. Khao To Jano — Multi-Vendor Food Delivery Marketplace
+
+A full-stack food delivery application designed to connect customers with multiple restaurants and food vendors.
+
+The platform explores the business workflows and technical architecture required to operate a multi-vendor food delivery marketplace.
+
+**Key Development Areas:**
+- Multi-vendor marketplace architecture
+- Restaurant discovery and management
+- Restaurant-owner registration and authentication
+- Role-based access control
+- REST API development
+- Customer and restaurant-owner workflows
+- Order lifecycle and order management
+- Database modelling and backend logic
+- Customer and administrative interfaces
+
+**Technology Stack:** React, Redux Toolkit, Node.js, Express.js, MongoDB, Mongoose and supporting backend technologies.
+
+**Status:** Live Application
+
+**Live App:** https://khao-to-jano.vercel.app/
+
+**GitHub Repository:** https://github.com/aarshichanda/khao-to-jano
+
+### 2. ToolNoCap — AI Tools Discovery Platform
+
+A platform for discovering AI tools and exploring trending and popular projects from the Hugging Face ecosystem.
+
+**Key Development Areas:**
+- AI tool discovery and curation
+- Hugging Face data exploration
+- Trending and popular AI Spaces
+- Product discovery and categorisation
+- Affiliate monetisation opportunities
+
+**Status:** Deployed
+
+**Live App:** https://toolnocap-vpvv.vercel.app/
+
+### 3. FlowLowkey — Lead Capture & Workflow Automation
+
+A business automation product designed to capture leads from forms and automatically route them to Google Sheets, Email and planned WhatsApp integrations.
+
+**Key Development Areas:**
+- Automated lead capture
+- Google Sheets integration
+- Email notification workflows
+- WhatsApp Cloud API integration
+- Subscription-based product model
+- Payment gateway integration
+
+**Technology Stack:** React, Vite, Node.js, Express.js, Google Sheets API, Paddle and PayU.
+
+**Status:** Deployed. Payment integration has not been tested end-to-end. WhatsApp integration is not yet implemented.
+
+**Live App:** https://flowlowkey.vercel.app/
+
+### 4. PitchPuffin — Proposal Support Application
+
+A proposal-support application designed to help freelancers and businesses create structured, professional client proposals.
+
+**Key Development Areas:**
+- Proposal creation workflows
+- Client-focused proposal structure
+- Application development
+- Subscription-based monetisation
+- Payment gateway integration
+
+**Technology Stack:** React, Vite and supporting backend technologies.
+
+**Status:** Deployed. Live payment integration is pending.
+
+**Live App:** https://pitchpuffin.vercel.app/
+
+---
+
+## Projects in Development
+
+### 5. AuthForge — Authentication & User Management
+
+An authentication-focused software product exploring reusable authentication workflows and user-management capabilities.
+
+**Development Focus:**
+- User registration and login
+- Authentication architecture
+- Backend API development
+- Secure authentication workflows
+- Frontend and backend integration
+
+**Status:** Frontend deployed. Backend development in progress.
+
+**Live Preview:** https://authforge-topaz.vercel.app/
+
+---
+
+## Upcoming Projects
+
+### 6. WhiskingMonkey.info — WhiskingMonkey E-Journal
+
+An independent digital publication under WhiskingMonkey, covering digital marketing, technology, AI, business and emerging industry trends.
+
+**Focus Areas:**
+- Digital marketing and growth insights
+- AI and technology developments
+- Business and entrepreneurship
+- Industry analysis and practical guides
+- Curated resources and affiliate recommendations
+
+**Technology:** WordPress, Custom Theme Development, PHP, HTML, CSS and JavaScript.
+
+**SEO:** Yoast SEO.
+
+**Status:** UI Designed | Local Homepage Implemented | Deployment Planned
+
+**Domain:** https://whiskingmonkey.info/ (coming live soon)
+
+### 7. IndiaImpartial — Discover India Beyond the Obvious
+
+A travel and cultural discovery platform exploring Indian destinations, regional heritage, local experiences and the roots of Indian culture.
+
+The platform aims to make discovering India's diverse destinations and cultural identity more accessible through curated travel information and editorial storytelling.
+
+**Focus Areas:**
+- Indian travel destinations
+- Regional culture and heritage
+- Lesser-known places and experiences
+- Travel guides and destination discovery
+- Local traditions and Indian roots
+
+**Technology:** WordPress, Custom Theme Development, PHP, HTML, CSS and JavaScript.
+
+**SEO:** Yoast SEO.
+
+**Status:** UI Designed | Frontend Deployment Planned
+
+### 8. SANTRA — Tangy Retail Therapy
+
+An e-commerce MVP designed as the foundation for a broader lifestyle and everyday shopping brand, with potential expansion into dropshipping.
+
+**Focus Areas:**
+- Custom e-commerce storefront
+- Product discovery and catalogues
+- Shopping cart and checkout
+- Order and inventory management
+- E-commerce operations and monetisation
+
+**Technology:** WordPress, WooCommerce, Custom Theme Development, PHP, HTML, CSS and JavaScript.
+
+**SEO:** Yoast SEO.
+
+**Status:** UI Designed | Frontend Deployment Planned
+
+**Brand:** SANTRA — Tangy Retail Therapy.
 
 ---
 
 ## Technical Skills & Tools
+
+### Digital Marketing & Growth
+
+- Digital marketing strategy
+- Search Engine Optimisation (SEO)
+- Organic growth and search visibility
+- Content marketing and digital communication
+- Website optimisation
+- WordPress and CMS management
+- Marketing automation
+- Digital business development
+- Affiliate marketing
 
 ### Programming Languages & Frontend Development
 
@@ -52,6 +243,8 @@ I am particularly interested in backend engineering, product development, AI aut
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
+![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?style=flat-square&logo=woocommerce&logoColor=white)
 
 ### Engineering Concepts & Workflows
 
@@ -59,115 +252,58 @@ I am particularly interested in backend engineering, product development, AI aut
 - Authentication and role-based access control
 - Database modelling and application architecture
 - API testing and documentation
-- CI/CD pipelines and deployment workflows
+- Payment gateway integration
+- Application deployment and CI/CD workflows
 - Agile and Scrum project workflows
-- Text-to-SQL workflows
-- AI-assisted development and prompt engineering
-
-### Technical Communication & Digital Growth
-
-- Technical writing and developer documentation
-- API documentation and information architecture
-- Content strategy and content development
-- Search Engine Optimisation (SEO)
-- Digital marketing and organic growth
-- WordPress content management
-- Content operations and workflow development
-- Business-focused digital communication
+- AI-assisted development
+- Prompt engineering and AI-enabled workflows
 
 ---
 
-## Featured Projects
+## Certifications & Professional Development
 
-### 1. Khao To Jano — Multi-Vendor Food Delivery Marketplace
+**Digital Marketing**
 
-Khao To Jano is a full-stack food delivery marketplace designed to connect customers with multiple restaurants and food vendors through restaurant discovery, menu browsing and online food ordering.
+- Advanced Digital Marketing Program — PIIDM (Certified)
 
-The project explores the architecture and business workflows required to operate a multi-vendor food delivery platform.
+**GeeksforGeeks**
 
-**Key Development Areas:**
+- MERN Full-Stack Web Development with AI (Certified)
+- AI Engineering Course: Generative AI & Agentic AI — Ongoing
 
-- Multi-vendor marketplace architecture
-- Restaurant discovery and management
-- Restaurant-owner registration and authentication
-- Role-based access control
-- REST API development
-- Customer and restaurant-owner workflows
-- Order lifecycle and order management
-- Database design and backend logic
-- Customer-facing and administrative interfaces
+**Continuing Development**
 
-**Technology Stack:** React, Redux Toolkit, Node.js, Express.js, MongoDB, Mongoose and related backend technologies.
-
-**Repository:** [View Khao To Jano on GitHub](https://github.com/aarshichanda/khao-to-jano)
-
-### 2. WhiskingMonkey — Digital & Technology Solutions
-
-WhiskingMonkey is my independent business initiative focused on solving business problems through digital strategy and technology.
-
-The brand operates across four core service areas:
-
-- **Digital Marketing:** Content strategy, digital growth and online visibility.
-- **Development:** Websites, applications and practical digital products.
-- **AI & Automation:** AI-enabled workflows, integrations and business process automation.
-- **Technical Writing:** Technical content, documentation and communication.
-
-The initiative explores how business requirements, technology implementation and effective communication can come together to create useful digital solutions.
-
-**Website:** [Visit WhiskingMonkey](https://whiskingmonkey.com/)
-
-### 3. Banking Simulation — Planned Portfolio Project
-
-An advanced simulated banking application exploring the engineering principles behind reliable financial transaction systems.
-
-The project is planned around:
-
-- Ledger-based transaction architecture
-- Account-to-account transfers
-- Transaction consistency and concurrency safety
-- Audit logs and transaction history
-- Administrative dashboard
-- Simulated fraud detection
-- AI-assisted transaction insights
-
-**Planned Technology Stack:** React, Node.js, Express.js and MongoDB.
-
-This is a simulated portfolio project designed for engineering exploration. It does not connect to real banking systems or process real money.
+- Backend engineering and application architecture
+- Generative AI and AI agents
+- AI-enabled business automation
+- SaaS product development and monetisation
+- System design and application reliability
+- Technical documentation and developer experience
 
 ---
 
 ## What I'm Currently Exploring
 
-- Backend engineering and application architecture
-- API design, integration and system workflows
-- Product thinking and product development
-- AI agents and workflow automation
-- AI-enabled business solutions
-- System design and application reliability
+- Digital marketing and business growth strategies
+- Backend engineering and system architecture
+- AI engineering and intelligent automation
+- SaaS product development and monetisation
+- API integrations and application workflows
+- Product strategy and software entrepreneurship
+- WordPress custom theme development
+- WooCommerce and custom e-commerce solutions
 - Technical documentation and developer experience
-- Building practical, business-oriented digital products
-
----
-
-## My Professional Perspective
-
-I enjoy combining business strategy, technology and clear communication to build practical digital solutions and meaningful product experiences.
-
-My experience in content strategy and digital growth has taught me to understand business requirements, communicate ideas clearly and create meaningful digital experiences.
-
-My development work allows me to explore how those ideas translate into functioning applications, reliable backend systems and practical technology solutions.
-
-I am interested in connecting business needs with technology, combining strategic thinking with hands-on execution and creating solutions that deliver practical value.
 
 ---
 
 ## Let's Connect
 
-- **Portfolio:** [Explore my work](https://aarshi-portfolio-jade.vercel.app/)
-- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/aarshi-chanda/)
-- **WhiskingMonkey:** [Visit the website](https://whiskingmonkey.com/)
-- **GitHub:** [Explore my repositories](https://github.com/aarshichanda)
+- **Portfolio:** https://aarshi-portfolio-jade.vercel.app/
+- **LinkedIn:** https://www.linkedin.com/in/aarshi-chanda/
+- **WhiskingMonkey:** https://whiskingmonkey.com/
+- **WhiskingMonkey E-Journal:** https://whiskingmonkey.info/
+- **GitHub:** https://github.com/aarshichanda
 
 ---
 
-*Bringing 20 years of content and digital experience together with technology, product thinking and AI-enabled solutions.*
+*Building digital growth strategies, developing software products and exploring the possibilities of AI-enabled technology.*
