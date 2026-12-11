@@ -301,7 +301,6 @@ An e-commerce MVP designed as the foundation for a broader lifestyle and everyda
 - **Portfolio:** https://aarshi-portfolio-jade.vercel.app/
 - **LinkedIn:** https://www.linkedin.com/in/aarshi-chanda/
 - **WhiskingMonkey:** https://whiskingmonkey.com/
-- **WhiskingMonkey E-Journal:** https://whiskingmonkey.info/
 - **GitHub:** https://github.com/aarshichanda
 
 ---
